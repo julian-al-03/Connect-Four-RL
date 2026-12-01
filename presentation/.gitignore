@@ -1,0 +1,12 @@
+# Rendered output (recreate with ./render.sh)
+media/
+slides/
+slides_high/
+slides_low/
+slides.html
+slide_counts.json
+
+# Python
+.venv/
+__pycache__/
+.DS_Store
